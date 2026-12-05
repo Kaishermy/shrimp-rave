@@ -17,4 +17,4 @@ Once inside the project window, multiple key bindings and mouse movements are su
 | `M` | Toggle mouse look |
 | `MOUSE` | Move camera |
 
-<img width="426" height="240" alt="shrimp" src="https://github.com/user-attachments/assets/eee63d9b-4f65-4ae2-be97-5b79f6154264" />
+![Shrimp scene demo](shrimp.gif)
